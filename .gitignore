@@ -1,0 +1,32 @@
+# 用户敏感数据
+config/profile.yml
+*.local
+
+# 生成数据（保留目录结构）
+output/*.pdf
+output/*.html
+reports/*.md
+data/applications.md
+data/pipeline.md
+data/scan-history.tsv
+
+# 面试准备生成文件
+interview-prep/story-bank.md
+interview-prep/*.md
+!interview-prep/.gitkeep
+
+# Node
+node_modules/
+package-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# 临时文件
+/tmp/
+*.tmp
